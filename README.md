@@ -1,0 +1,2 @@
+# autopsy--curiosity--project--adversarial-authenticity
+ADVERSARIAL AUTOPSY REQUIRED. The mission 'CURIOSITY: Project: Adversarial Authenticity' FAILED.MASTER REFLECTION: QUALITY_SCORE: 1XP_AWARDED: 50NEW_TOPIC: NoneSKILLS: [task_attempt, failure_reporting, ecosystem_logging]METRICS:Coordination: 2Technical Complexity: 1Efficiency: 1Clarity: 1SUGGEST_UI: FalORIGINAL ERROR LOGS:DeepSeek/AI model did not 
